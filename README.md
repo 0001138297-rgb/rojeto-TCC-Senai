@@ -33,7 +33,6 @@ Facilitar o acesso à informação de forma clara e inclusiva
 Valorizar a participação de jovens, especialmente meninas, nas áreas de ciência e tecnologia
 
 Linguagens escolhidas:
-(Front-end): 
 -HTML
 -CSS
 -JavaScript
