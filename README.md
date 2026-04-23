@@ -1,4 +1,4 @@
-equipe selecionou a demanda intitulada:
+Nossa equipe selecionou a demanda intitulada:
 
 “Estratégia digital para divulgação da temática saneamento básico e recursos hídricos do projeto Guardiãs das Águas para comunidades e escolas”, proposta pela Universidade Federal de Uberlândia, com o objetivo de ampliar o alcance das ações de educação ambiental desenvolvidas pelo projeto.
 
